@@ -78,15 +78,15 @@ For example
 - On the first line, type header text between two pipes and repeat the same for the next header
 - On the second line, type one or two hyphens between pipes, repeat this as many times as the header
 - On the third line, to make the description row of a table, do the same as done on the first line.
-- You can add as many rows and columns as you want by repeating the above steps.
+- You can add as many rows and columns as you want by repeating the above steps.  
   
-    |header1|header2|header3| 
+|header1|header2|header3| 
 
-    |-|-|-|
+|-|-|-|
 
-    |description|row|one|
+|description|row|one|
 
-    |description|row|two|
+|description|row|two|
  
   
 |header1|header2|header3| 
