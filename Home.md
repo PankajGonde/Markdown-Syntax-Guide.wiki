@@ -1,6 +1,6 @@
 # Learnig Basic Markdown Syntax
 #### 1. Headings
-- To make headings, numbered hash tag or pound sign (#) is used in front of the heading text with a space. 
+- To make headings, a hashtag or pound sign (#) is used in front of the heading text with a space. 
 - One hash (#) to six hash (######) signs are used to make headings or sub-headings, here # makes the largest size, and ###### makes the smallest size heading. 
     # # Heading text here 
     ## ## Heading text here
@@ -53,28 +53,28 @@ ___
 #### 12. Create Link
 - To add link, put the link text in bracket[] followed by the link in parentheses().
 - You can also add a title to the link by putting it in quotation marks after the link, the title text is seen when hovering over it.
-\[Facebook link](https://www.facebool.in "Famous social media platform")
- [facebook link](https://www.facebool.in "Famouse social media platform")
+[Facebook link](https://www.facebool.in "Famous social media platform")
+ \[facebook link](https://www.facebool.in "Famouse social media platform")
 ---
 #### 13. Images
-- To add an image, exclamation mark(!) followed by alt text in bracket[alt text], and path or URL to an image in parentheses.
- 
-\!\[laughing outloud]("D:\laughing-emoji-fre-downlo-5.png)
+- To add an image, exclamation mark(!) followed by alt text in bracket[alt text], and path or URL to an image in parentheses.  
 
-![laughing outloud]("D:\laughing-emoji-fre-downlo-5.png)
+ ![laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)  
+\!\[laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)
+
 ---
 #### 14. URLs and Email Addresses links
-- To quickly add email address and URL links, insert them between angle brackets (<>).
+- To quickly add email address and URL links, insert them between angle brackets (<>).  
+You can contact me at <pankajgonde.pg@gmail.com>  
 \<pankajgonde.pg@gmail.com>
-You can contact me at <pankajgonde.pg@gmail.com>
 ---
 #### 15. Escaping characters
-- Here escaping characters means using character as character and not as markdown tag. To do it, use a backslash(\\) before character.
+- Here escaping characters means using character as character and not as markdown tag. To do it, use a backslash(\\) before character.  
 For example   
 \\- without a backslash, the dash would become a bullet point.
 ---
 #### 16. Table
-- Pipes (|) and hyphen (-) characters are used to make a table.
+- Pipes (|) and hyphen (-) symbols are used to make a table.
 - On the first line, type header text between two pipes and repeat the same for the next header
 - On the second line, type one or two hyphens between pipes, repeat this as many times as the header
 - On the third line, to make the description row of a table, do the same as done on the first line.
