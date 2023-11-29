@@ -6,7 +6,7 @@
     ## ## Heading text here
     ##### ##### Heading text here 
     ###### ###### Heading text here 
-
+ 
 ---
 #### 2. Paragraphs
 - To create a paragraph, **a blank line** is kept between two paragraphs or two lines of the text.
@@ -15,11 +15,11 @@ ___
 - To create an Ordered list, the period should follow the number.
 ---
 #### 4. Unordered List
-- To create an Unordered list, one of the - hyphen (-) or plus (+) or asterisks (*) - is used in front of a text line. 
-- To create a Nested list, give two or more blank spaces or indent.
+- To create an Unordered list, a hyphen (-) or plus (+) or asterisk (*) - is used in front of a text line. 
+- To create a Nested list, give two or more spaces or indent.
 ---
 #### 5. Horizontal Rules
- - To create Horizontal Rules, just type minimum three hyphens(---) or three asterisks(***) or three underscores(___).
+ - To create Horizontal Rules, type minimum three hyphens(---) or three asterisks(***) or three underscores(___).
  ___
 #### 6. Bold Text
 - To bold text, use two asterisks(**) or two underscores (__) before and after the text or word or phrase without space.  
@@ -51,27 +51,37 @@ ___
           </html>
 ---
 #### 12. Create Link
-- To add link, put the link text in bracket[] followed by the link in parentheses().
+- To add a link, put the link text in bracket [] followed by the link in parentheses().
 - You can also add a title to the link by putting it in quotation marks after the link, the title text is seen when hovering over it.
-[Facebook link](https://www.facebool.in "Famous social media platform")
- \[facebook link](https://www.facebool.in "Famouse social media platform")
+[Facebook link](https://www.facebool.in "Famous social media platform")  
+
+ \[facebook link](https://www.facebool.in "Famouse social media platform")     
+
+
 ---
 #### 13. Images
-- To add an image, exclamation mark(!) followed by alt text in bracket[alt text], and path or URL to an image in parentheses.  
+- To add an image, exclamation mark(!) followed by alt text in square bracket[], and path or URL of an image in parentheses.  
 
  ![laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)  
-\!\[laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)
+  
+\!\[laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)   
+
 
 ---
 #### 14. URLs and Email Addresses links
 - To quickly add email address and URL links, insert them between angle brackets (<>).  
 You can contact me at <pankajgonde.pg@gmail.com>  
-\<pankajgonde.pg@gmail.com>
+  
+\<pankajgonde.pg@gmail.com>   
+
 ---
 #### 15. Escaping characters
-- Here escaping characters means using character as character and not as markdown tag. To do it, use a backslash(\\) before character.  
-For example   
-\\- without a backslash, the dash would become a bullet point.
+- Here escaping characters means using a character as a character and not as a markdown tag. To do it, use a backslash(\\) before character.  
+For example  
+  
+\\- without a backslash, the dash would become a bullet point.    
+ 
+
 ---
 #### 16. Table
 - Pipes (|) and hyphen (-) symbols are used to make a table.
@@ -89,7 +99,3 @@ For example
 |description|row|two|
  
   
-|header1|header2|header3| 
-|-|-|-|
-| description | row | one |
-| description | row| two |
