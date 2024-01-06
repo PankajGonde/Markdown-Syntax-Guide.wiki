@@ -2,17 +2,17 @@
 #### 1. Headings
 - To make headings, a hashtag or pound sign (#) is used in front of the heading text with a space. 
 - One hash (#) to six hash (######) signs are used to make headings or sub-headings, here # makes the largest size, and ###### makes the smallest size heading. 
-    # # Heading text here 
-    ## ## Heading text here
-    ##### ##### Heading text here 
-    ###### ###### Heading text here 
+    # # Heading text  
+    ## ## Heading text 
+    ##### ##### Heading text  
+    ###### ###### Heading text  
  
 ---
 #### 2. Paragraphs
 - To create a paragraph, **a blank line** is kept between two paragraphs or two lines of the text.
 ___
 #### 3. Ordered List
-- To create an Ordered list, the period should follow the number.
+- To create an Ordered list, a period should follow the number.
 ---
 #### 4. Unordered List
 - To create an Unordered list, a hyphen (-) or plus (+) or asterisk (*) - is used in front of a text line. 
@@ -43,15 +43,15 @@ ___
 
 ---
 ***11.*** **Code Block**
-- To add a code block, indent every line with one tab or a minimum of four spaces.  
+- To add a code block, indent every line with one tab or at least four spaces.  
     
          <html>
               <p>
               </p>
           </html>
 ---
-#### 12. Create Link
-- To add a link, put the link text in bracket [] followed by the link in parentheses().
+#### 12. Add Link
+- To add a link, insert the link text in square brackets[] followed by the link in parentheses().
 - You can also add a title to the link by putting it in quotation marks after the link, the title text is seen when hovering over it.
 [Facebook link](https://www.facebool.in "Famous social media platform")  
 
@@ -59,8 +59,8 @@ ___
 
 
 ---
-#### 13. Images
-- To add an image, exclamation mark(!) followed by alt text in square bracket[], and path or URL of an image in parentheses.  
+#### 13. Image
+- To add an image, exclamation mark(!) followed by alt text in square bracket[], and the path or URL of an image in parentheses.  
 
  ![laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)  
   
@@ -69,7 +69,7 @@ ___
 
 ---
 #### 14. URLs and Email Addresses links
-- To quickly add email address and URL links, insert them between angle brackets (<>).  
+- To quickly add email address and URL links, insert it between angle brackets (<>).  
 You can contact me at <pankajgonde.pg@gmail.com>  
   
 \<pankajgonde.pg@gmail.com>   
@@ -77,7 +77,7 @@ You can contact me at <pankajgonde.pg@gmail.com>
 ---
 #### 15. Escaping characters
 - Here escaping characters means using a character as a character and not as a markdown tag. To do it, use a backslash(\\) before character.  
-For example  
+  
   
 \\- without a backslash, the dash would become a bullet point.    
  
