@@ -62,9 +62,9 @@ ___
 #### 13. Image
 - To add an image, exclamation mark(!) followed by alt text in square bracket[], and the path or URL of an image in parentheses.  
 
- ![laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)  
+ ![laughing smiley](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)  
   
-\!\[laughing outloud](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)   
+\!\[laughing smiley](https://github.com/PankajGonde/learning-markdown-syntax/blob/9e310c019c9218a4db8f88754d3d1bb31bee4597/laughing-emoji-free-download-5.png)   
 
 
 ---
